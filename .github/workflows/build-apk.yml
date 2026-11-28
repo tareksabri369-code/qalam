@@ -51,8 +51,10 @@ jobs:
           # 64-bit + 32-bit ARM cover practically every real phone and halve the build time
           ./gradlew assembleRelease --no-daemon -PreactNativeArchitectures=arm64-v8a,armeabi-v7a
 
-      - name: Name the APK
-        run: cp android/app/build/outputs/apk/release/app-release.apk azkar-app.apk
+      - name: Name the APK and add a zip copy (some browsers stall on .apk downloads)
+        run: |
+          cp android/app/build/outputs/apk/release/app-release.apk azkar-app.apk
+          zip -0 azkar-app-apk.zip azkar-app.apk
 
       - uses: actions/upload-artifact@v4
         with:
@@ -66,5 +68,8 @@ jobs:
           name: أذكار المسلم — build ${{ github.run_number }}
           body: |
             حمّل `azkar-app.apk` من الموبايل وثبّته (اسمح بالتثبيت من مصادر غير معروفة).
+            لو المتصفح وقف التحميل، نزّل `azkar-app-apk.zip` وافتحه من «ملفاتي» واعمل له فك ضغط.
             Built from ${{ github.sha }}.
-          files: azkar-app.apk
+          files: |
+            azkar-app.apk
+            azkar-app-apk.zip
