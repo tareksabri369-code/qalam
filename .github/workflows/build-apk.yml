@@ -1,33 +1,69 @@
-name: Build Qalam APK
+name: Build Azkar APK
 
 on:
   push:
+    branches: [main]
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: write # needed to publish the APK as a GitHub Release
+
+concurrency:
+  group: apk-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 75
     steps:
       - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22 # react-native 0.88 / expo 58 need ^22.13 or ^24.3
+          cache: npm
+
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
-          java-version: '17'
-      - uses: gradle/actions/setup-gradle@v3
-        with:
-          gradle-version: '8.7'
-      - name: Build APK
-        run: gradle assembleRelease --no-daemon
-      - run: cp app/build/outputs/apk/release/app-release.apk Qalam.apk
+          java-version: '17' # the React Native Gradle plugin uses jvmToolchain(17)
+
+      - uses: gradle/actions/setup-gradle@v4 # caches Gradle downloads between runs
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Type-check
+        run: npx tsc --noEmit
+
+      - name: Generate the native Android project (Expo prebuild)
+        run: npx expo prebuild --platform android --no-install
+        env:
+          CI: 1
+          EXPO_NO_TELEMETRY: 1
+
+      - name: Build the release APK
+        working-directory: android
+        run: |
+          echo "org.gradle.jvmargs=-Xmx4g -XX:MaxMetaspaceSize=1g" >> gradle.properties
+          # 64-bit + 32-bit ARM cover practically every real phone and halve the build time
+          ./gradlew assembleRelease --no-daemon -PreactNativeArchitectures=arm64-v8a,armeabi-v7a
+
+      - name: Name the APK
+        run: cp android/app/build/outputs/apk/release/app-release.apk azkar-app.apk
+
       - uses: actions/upload-artifact@v4
         with:
-          name: Qalam-apk
-          path: Qalam.apk
-      - uses: softprops/action-gh-release@v2
+          name: azkar-app-apk
+          path: azkar-app.apk
+
+      - name: Publish a release with the APK
+        uses: softprops/action-gh-release@v2
         with:
-          tag_name: v1.0.${{ github.run_number }}
-          name: Qalam ${{ github.run_number }}
-          files: Qalam.apk
+          tag_name: azkar-v1.0.${{ github.run_number }}
+          name: أذكار المسلم — build ${{ github.run_number }}
+          body: |
+            حمّل `azkar-app.apk` من الموبايل وثبّته (اسمح بالتثبيت من مصادر غير معروفة).
+            Built from ${{ github.sha }}.
+          files: azkar-app.apk

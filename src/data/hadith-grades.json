@@ -1,0 +1,609 @@
+{
+  "about": "Local hadith-grading database. Each key is referenced by items in azkar.json (field `hadith`). Rulings with via=dorar were copied verbatim from the Dorar API (https://dorar.net/dorar_api.json, scholar filter m[]=1420 for al-Albani) on verifiedAt. Rulings with via=hisn are quoted from the takhrij of Hisn al-Muslim (Sa'id al-Qahtani). partial=true means the ruling concerns only a specific wording/addition, so it is shown but not used to decide the overall grade. retracted=true means Dorar notes that the scholar later changed this ruling. No ruling of Sheikh Abu Ishaq al-Huwayni is included because none was found in a verifiable source (Dorar lists him as scholar id 1440 but returned zero rulings on the verification date). Add his rulings here (by=huwayni) with book and page once you verify them.",
+  "verifiedAt": "2026-11-27",
+  "hadiths": {
+    "kursi_day": {
+      "source": "أخرجه الحاكم (1/562)، وعزاه الألباني في «صحيح الترغيب» إلى النسائي والطبراني",
+      "hisn": 75,
+      "dorar": "أجير من الجن حتى يمسي",
+      "rulings": [
+        { "by": "albani", "text": "صحيح", "book": "صحيح الترغيب", "ref": "662", "via": "dorar" },
+        { "by": "albani", "text": "هذه زيادة شاذة", "book": "السلسلة الصحيحة", "ref": "7/743", "via": "dorar", "partial": true, "note": "على لفظ: «آيةُ الكرسيِّ... مَن قالَها حينَ يُمسِي أُجيرَ منَّا»" }
+      ]
+    },
+    "muawwidhat_day": {
+      "source": "أخرجه أبو داود (5082)، والترمذي (3575)",
+      "hisn": 76,
+      "dorar": "تكفيك من كل شيء",
+      "rulings": [
+        { "by": "albani", "text": "حسن", "book": "صحيح أبي داود", "ref": "5082", "via": "dorar" },
+        { "by": "albani", "text": "حسن", "book": "صحيح الترمذي", "ref": "3575", "via": "dorar" },
+        { "by": "albani", "text": "صحيح", "book": "صحيح الجامع", "ref": "4406", "via": "dorar" }
+      ]
+    },
+    "asbahna_mulk": {
+      "source": "رواه مسلم (2723)",
+      "hisn": 77,
+      "sahihayn": "muslim",
+      "dorar": "أمسينا وأمسى الملك لله والحمد لله",
+      "rulings": []
+    },
+    "bika_asbahna": {
+      "source": "أخرجه الترمذي (3391)، وأبو داود (5068)، وابن ماجه (3868)",
+      "hisn": 78,
+      "dorar": "اللهم بك أصبحنا وبك أمسينا",
+      "rulings": [
+        { "by": "albani", "text": "صحيح", "book": "صحيح ابن ماجه", "ref": "3133", "via": "dorar" }
+      ]
+    },
+    "sayyid_istighfar": {
+      "source": "رواه البخاري (6306)",
+      "hisn": 79,
+      "sahihayn": "bukhari",
+      "dorar": "سيد الاستغفار",
+      "rulings": []
+    },
+    "ashhaduka": {
+      "source": "أخرجه أبو داود (5069)، والبخاري في «الأدب المفرد»، والنسائي في «عمل اليوم والليلة»",
+      "hisn": 80,
+      "dorar": "اللهم إني أصبحت أشهدك وأشهد حملة عرشك",
+      "rulings": [
+        { "by": "albani", "text": "ضعيف", "book": "ضعيف أبي داود", "ref": "5069", "via": "dorar" },
+        { "by": "albani", "text": "ضعيف", "book": "ضعيف الجامع", "ref": "5731", "via": "dorar" },
+        { "by": "albani", "text": "ضعيف", "book": "السلسلة الضعيفة", "ref": "1041", "via": "dorar" },
+        { "by": "ibnbaz", "text": "حسن ولا بأس به", "book": "فتاوى نور على الدرب", "ref": "308/34", "via": "dorar" },
+        { "by": "arnaut", "text": "حسن", "book": "تخريج سنن أبي داود", "ref": "5069", "via": "dorar" }
+      ]
+    },
+    "nima": {
+      "source": "أخرجه أبو داود (5073)، والنسائي في «عمل اليوم والليلة»، وابن حبان",
+      "hisn": 81,
+      "dorar": "ما أصبح بي من نعمة أو بأحد من خلقك",
+      "rulings": [
+        { "by": "albani", "text": "ضعيف", "book": "ضعيف أبي داود", "ref": "5073", "via": "dorar" },
+        { "by": "albani", "text": "ضعيف", "book": "ضعيف الجامع", "ref": "5730", "via": "dorar" },
+        { "by": "albani", "text": "إسناده ضعيف", "book": "الكلم الطيب", "ref": "26", "via": "dorar" },
+        { "by": "ibnbaz", "text": "حسّن إسناده", "book": "تحفة الأخيار", "ref": "ص 24", "via": "hisn" }
+      ]
+    },
+    "afini": {
+      "source": "أخرجه أبو داود (5090)، وأحمد، والبخاري في «الأدب المفرد»",
+      "hisn": 82,
+      "dorar": "اللهم عافني في بدني اللهم عافني في سمعي",
+      "rulings": [
+        { "by": "albani", "text": "إسناده حسن", "book": "صحيح أبي داود", "ref": "5090", "via": "dorar" },
+        { "by": "albani", "text": "إسناده حسن أو قريب منه", "book": "تمام المنة", "ref": "232", "via": "dorar" },
+        { "by": "albani", "text": "ضعيف", "book": "ضعيف الجامع", "ref": "1210", "via": "dorar" },
+        { "by": "ibnbaz", "text": "حسّنه", "book": "تحفة الأخيار", "ref": "ص 26", "via": "hisn" }
+      ]
+    },
+    "hasbi": {
+      "source": "أخرجه أبو داود (5081) موقوفًا على أبي الدرداء، وابن السني (71) مرفوعًا",
+      "hisn": 83,
+      "dorar": "حسبي الله لا إله إلا هو عليه توكلت سبع مرات",
+      "rulings": [
+        { "by": "albani", "text": "موضوع", "book": "ضعيف أبي داود", "ref": "5081", "via": "dorar" },
+        { "by": "albani", "text": "منكر", "book": "السلسلة الضعيفة", "ref": "5286", "via": "dorar" },
+        { "by": "albani", "text": "ضعيف موقوف", "book": "ضعيف الترغيب", "ref": "382", "via": "dorar" },
+        { "by": "arnaut", "text": "صحّح إسناده (هو وعبد القادر الأرناؤوط)", "book": "تحقيق زاد المعاد", "ref": "2/376", "via": "hisn" }
+      ]
+    },
+    "afw": {
+      "source": "أخرجه أبو داود (5074)، وابن ماجه (3871)",
+      "hisn": 84,
+      "dorar": "أسألك العفو والعافية في ديني ودنياي وأهلي ومالي",
+      "rulings": [
+        { "by": "albani", "text": "صحيح", "book": "صحيح أبي داود", "ref": "5074", "via": "dorar" },
+        { "by": "albani", "text": "صحيح", "book": "صحيح ابن ماجه", "ref": "3135", "via": "dorar" }
+      ]
+    },
+    "alim_ghayb": {
+      "source": "أخرجه الترمذي (3392)، وأبو داود (5067)",
+      "hisn": 85,
+      "dorar": "عالم الغيب والشهادة فاطر السماوات والأرض رب كل شيء ومليكه",
+      "rulings": [
+        { "by": "albani", "text": "صحيح", "book": "صحيح الترمذي", "ref": "3392", "via": "dorar" },
+        { "by": "albani", "text": "صحيح", "book": "صحيح أبي داود", "ref": "5067", "via": "dorar" }
+      ]
+    },
+    "bismillah_la_yadurr": {
+      "source": "أخرجه أبو داود (5088)، والترمذي (3388)، وابن ماجه (3869)",
+      "hisn": 86,
+      "dorar": "لا يضر مع اسمه شيء في الأرض ولا في السماء",
+      "rulings": [
+        { "by": "albani", "text": "صحيح", "book": "صحيح أبي داود", "ref": "5088", "via": "dorar" },
+        { "by": "albani", "text": "حسن صحيح", "book": "صحيح الترمذي", "ref": "3388", "via": "dorar" },
+        { "by": "albani", "text": "صحيح", "book": "صحيح ابن ماجه", "ref": "3134", "via": "dorar" },
+        { "by": "ibnbaz", "text": "حسّن إسناده", "book": "تحفة الأخيار", "ref": "ص 39", "via": "hisn" }
+      ]
+    },
+    "raditu": {
+      "source": "أخرجه أبو داود (5072)، والترمذي (3389)، وأحمد",
+      "hisn": 87,
+      "dorar": "رضيت بالله ربا وبالإسلام دينا وبمحمد نبيا",
+      "rulings": [
+        { "by": "albani", "text": "ضعيف", "book": "ضعيف أبي داود", "ref": "5072", "via": "dorar" },
+        { "by": "albani", "text": "ضعيف", "book": "ضعيف الترمذي", "ref": "3389", "via": "dorar" },
+        { "by": "albani", "text": "ضعيف", "book": "ضعيف الجامع", "ref": "5734", "via": "dorar" },
+        { "by": "albani", "text": "حسن لغيره", "book": "صحيح الترغيب", "ref": "657", "via": "dorar", "partial": true, "note": "بلفظ آخر: «مَن قال إذا أصبح: رضيتُ بالله ربًّا...» (مرة واحدة في الصباح)" },
+        { "by": "ibnbaz", "text": "حسّنه", "book": "تحفة الأخيار", "ref": "ص 39", "via": "hisn" }
+      ]
+    },
+    "ya_hayy": {
+      "source": "أخرجه النسائي في «عمل اليوم والليلة»، والحاكم (1/545)",
+      "hisn": 88,
+      "dorar": "برحمتك أستغيث أصلح لي شأني كله",
+      "rulings": [
+        { "by": "albani", "text": "حسن", "book": "صحيح الترغيب", "ref": "661", "via": "dorar" },
+        { "by": "albani", "text": "حسن", "book": "صحيح الجامع", "ref": "5820", "via": "dorar" },
+        { "by": "albani", "text": "إسناده حسن", "book": "السلسلة الصحيحة", "ref": "227", "via": "dorar" }
+      ]
+    },
+    "fath_nasr": {
+      "source": "أخرجه أبو داود (5084)",
+      "hisn": 89,
+      "dorar": "خير هذا اليوم فتحه ونصره ونوره وبركته",
+      "rulings": [
+        { "by": "albani", "text": "ضعيف", "book": "ضعيف أبي داود", "ref": "5084", "via": "dorar" },
+        { "by": "albani", "text": "ضعيف", "book": "السلسلة الضعيفة", "ref": "5606", "via": "dorar" },
+        { "by": "albani", "text": "حسن", "book": "صحيح الجامع", "ref": "352", "via": "dorar" },
+        { "by": "arnaut", "text": "حسّن إسناده (هو وعبد القادر الأرناؤوط)", "book": "تحقيق زاد المعاد", "ref": "2/273", "via": "hisn" }
+      ]
+    },
+    "fitra": {
+      "source": "أخرجه أحمد (3/406)، والنسائي في «عمل اليوم والليلة»",
+      "hisn": 90,
+      "dorar": "أصبحنا على فطرة الإسلام",
+      "rulings": [
+        { "by": "albani", "text": "صحيح", "book": "صحيح الجامع", "ref": "4674", "via": "dorar" },
+        { "by": "albani", "text": "صحيح", "book": "السلسلة الصحيحة", "ref": "2989", "via": "dorar" },
+        { "by": "albani", "text": "[قوله: وإذا أمسى] شاذة", "book": "السلسلة الصحيحة", "ref": "6/1230", "via": "dorar", "partial": true, "note": "يتعلق بلفظ المساء فقط" }
+      ]
+    },
+    "subhan_100": {
+      "source": "رواه مسلم (2692)",
+      "hisn": 91,
+      "sahihayn": "muslim",
+      "dorar": "حين يصبح وحين يمسي سبحان الله وبحمده مائة مرة",
+      "rulings": []
+    },
+    "tahlil_10": {
+      "source": "أخرجه أبو داود (5077)، وابن ماجه (3867)، والنسائي في «عمل اليوم والليلة»",
+      "hisn": 92,
+      "dorar": "إذا أصبح لا إله إلا الله وحده لا شريك له له الملك وله الحمد وهو على كل شيء قدير كان له عدل رقبة",
+      "rulings": [
+        { "by": "albani", "text": "صحيح", "book": "صحيح أبي داود", "ref": "5077", "via": "dorar" },
+        { "by": "albani", "text": "صحيح", "book": "صحيح الترغيب", "ref": "656", "via": "dorar" },
+        { "by": "albani", "text": "صحيح", "book": "صحيح الترمذي", "ref": "3553", "via": "dorar", "note": "لفظ: «مَن قال عشر مرات...»" }
+      ]
+    },
+    "tahlil_100": {
+      "source": "رواه البخاري (3293)، ومسلم (2691)",
+      "hisn": 93,
+      "sahihayn": "both",
+      "dorar": "في يوم مائة مرة كانت له عدل عشر رقاب",
+      "rulings": []
+    },
+    "adad_khalqih": {
+      "source": "رواه مسلم (2726)",
+      "hisn": 94,
+      "sahihayn": "muslim",
+      "dorar": "عدد خلقه ورضا نفسه وزنة عرشه",
+      "rulings": []
+    },
+    "ilm_nafi": {
+      "source": "أخرجه ابن ماجه (925)، وابن السني",
+      "hisn": 95,
+      "dorar": "علما نافعا ورزقا طيبا وعملا متقبلا",
+      "rulings": [
+        { "by": "albani", "text": "صحيح", "book": "صحيح ابن ماجه", "ref": "762", "via": "dorar" },
+        { "by": "albani", "text": "إسناده جيد", "book": "تمام المنة", "ref": "233", "via": "dorar" }
+      ]
+    },
+    "istighfar_100": {
+      "source": "رواه البخاري (6307)، ومسلم (2702)",
+      "hisn": 96,
+      "sahihayn": "both",
+      "dorar": "إني لأستغفر الله وأتوب إليه في اليوم",
+      "rulings": []
+    },
+    "kalimat_tammat_evening": {
+      "source": "أخرجه الترمذي (3604)، وأحمد",
+      "hisn": 97,
+      "dorar": "حين يمسي ثلاث مرات أعوذ بكلمات الله التامات من شر ما خلق",
+      "rulings": [
+        { "by": "albani", "text": "صحيح", "book": "صحيح الترمذي", "ref": "3604", "via": "dorar" },
+        { "by": "albani", "text": "صحيح", "book": "صحيح الترغيب", "ref": "652", "via": "dorar" },
+        { "by": "albani", "text": "صحيح", "book": "صحيح الجامع", "ref": "6427", "via": "dorar" }
+      ]
+    },
+    "salat_10": {
+      "source": "أخرجه الطبراني",
+      "hisn": 98,
+      "dorar": "من صلى علي حين يصبح عشرا وحين يمسي عشرا",
+      "rulings": [
+        { "by": "albani", "text": "ضعيف", "book": "السلسلة الضعيفة", "ref": "5788", "via": "dorar" },
+        { "by": "albani", "text": "ضعيف", "book": "ضعيف الترغيب", "ref": "396", "via": "dorar" },
+        { "by": "albani", "text": "حسن", "book": "صحيح الجامع", "ref": "6357", "via": "dorar", "retracted": true, "note": "ثم تراجع الشيخ وضعّفه في الضعيفة (5788)" }
+      ]
+    },
+    "shirk_khafi": {
+      "source": "أخرجه أحمد من حديث أبي موسى الأشعري",
+      "dorar": "نعوذ بك من أن نشرك بك شيئا نعلمه",
+      "rulings": [
+        { "by": "albani", "text": "حسن لغيره", "book": "صحيح الترغيب", "ref": "36", "via": "dorar" }
+      ]
+    },
+    "astaghfir_azim": {
+      "source": "أخرجه أبو داود (1517)، والترمذي (3577)",
+      "dorar": "أستغفر الله العظيم الذي لا إله إلا هو الحي القيوم وأتوب إليه",
+      "rulings": [
+        { "by": "albani", "text": "صحيح", "book": "صحيح أبي داود", "ref": "1517", "via": "dorar" },
+        { "by": "albani", "text": "صحيح", "book": "صحيح الترمذي", "ref": "3577", "via": "dorar" },
+        { "by": "albani", "text": "ضعيف", "book": "الكلم الطيب", "ref": "39", "via": "dorar", "partial": true, "note": "رواية تقييده بثلاث مرات حين يأوي إلى فراشه" }
+      ]
+    },
+    "ya_rabb_lakal_hamd": {
+      "source": "أخرجه ابن ماجه (3801)",
+      "dorar": "كما ينبغي لجلال وجهك وعظيم سلطانك",
+      "rulings": [
+        { "by": "albani", "text": "ضعيف", "book": "ضعيف ابن ماجه", "ref": "763", "via": "dorar" },
+        { "by": "albani", "text": "ضعيف", "book": "ضعيف الجامع", "ref": "1877", "via": "dorar" },
+        { "by": "albani", "text": "ضعيف", "book": "ضعيف الترغيب", "ref": "961", "via": "dorar" }
+      ]
+    },
+    "ant_rabbi_tawakkalt": {
+      "source": "أخرجه ابن السني",
+      "dorar": "عليك توكلت وأنت رب العرش العظيم ما شاء الله كان وما لم يشأ لم يكن",
+      "rulings": [
+        { "by": "albani", "text": "ضعيف", "book": "الكلم الطيب", "ref": "28", "via": "dorar" },
+        { "by": "albani", "text": "ضعيف جدا", "book": "السلسلة الضعيفة", "ref": "6420", "via": "dorar" }
+      ]
+    },
+    "sleep_nafth": {
+      "source": "رواه البخاري (5017)، ومسلم (2192)",
+      "hisn": 99,
+      "sahihayn": "both",
+      "dorar": "جمع كفيه ثم نفث فيهما",
+      "rulings": []
+    },
+    "sleep_kursi": {
+      "source": "رواه البخاري (2311)",
+      "hisn": 100,
+      "sahihayn": "bukhari",
+      "dorar": "إذا أويت إلى فراشك فاقرأ آية الكرسي",
+      "rulings": []
+    },
+    "sleep_baqarah_end": {
+      "source": "رواه البخاري (5009)، ومسلم (807)",
+      "hisn": 101,
+      "sahihayn": "both",
+      "dorar": "الآيتين من آخر سورة البقرة في ليلة كفتاه",
+      "rulings": []
+    },
+    "sleep_bismika_wadatu": {
+      "source": "رواه البخاري (6320)، ومسلم (2714)",
+      "hisn": 102,
+      "sahihayn": "both",
+      "dorar": "باسمك ربي وضعت جنبي",
+      "rulings": []
+    },
+    "sleep_khalaqta": {
+      "source": "رواه مسلم (2712)",
+      "hisn": 103,
+      "sahihayn": "muslim",
+      "dorar": "اللهم إنك خلقت نفسي وأنت توفاها",
+      "rulings": []
+    },
+    "sleep_qini": {
+      "source": "أخرجه أبو داود (5045)، والترمذي (3399)",
+      "hisn": 104,
+      "dorar": "قني عذابك يوم تبعث عبادك",
+      "rulings": [
+        { "by": "albani", "text": "صحيح", "book": "صحيح الترمذي", "ref": "3399", "via": "dorar" },
+        { "by": "albani", "text": "صحيح دون قوله: «ثلاث مرار»", "book": "صحيح أبي داود", "ref": "5045", "via": "dorar" },
+        { "by": "albani", "text": "صحيح", "book": "صحيح الجامع", "ref": "4656", "via": "dorar", "note": "تراجع الشيخ عن تصحيح زيادة «ثلاث مرات»" }
+      ]
+    },
+    "sleep_amutu": {
+      "source": "رواه البخاري (6324)",
+      "hisn": 105,
+      "sahihayn": "bukhari",
+      "dorar": "باسمك اللهم أموت وأحيا",
+      "rulings": []
+    },
+    "sleep_tasbih": {
+      "source": "رواه البخاري (3113)، ومسلم (2727)",
+      "hisn": 106,
+      "sahihayn": "both",
+      "dorar": "تسبحان ثلاثا وثلاثين وتحمدان ثلاثا وثلاثين وتكبران أربعا وثلاثين",
+      "rulings": []
+    },
+    "sleep_rabb_samawat": {
+      "source": "رواه مسلم (2713)",
+      "hisn": 107,
+      "sahihayn": "muslim",
+      "dorar": "فالق الحب والنوى ومنزل التوراة والإنجيل والفرقان",
+      "rulings": []
+    },
+    "sleep_atamana": {
+      "source": "رواه مسلم (2715)",
+      "hisn": 108,
+      "sahihayn": "muslim",
+      "dorar": "الحمد لله الذي أطعمنا وسقانا وكفانا وآوانا",
+      "rulings": []
+    },
+    "sleep_sajda_mulk": {
+      "source": "أخرجه الترمذي (2892)",
+      "hisn": 110,
+      "dorar": "لا ينام حتى يقرأ الم تنزيل",
+      "rulings": [
+        { "by": "albani", "text": "صحيح", "book": "صحيح الترمذي", "ref": "2892", "via": "dorar" },
+        { "by": "albani", "text": "صحيح", "book": "السلسلة الصحيحة", "ref": "585", "via": "dorar" },
+        { "by": "albani", "text": "صحيح", "book": "صحيح الجامع", "ref": "4873", "via": "dorar" }
+      ]
+    },
+    "sleep_aslamtu": {
+      "source": "رواه البخاري (247)، ومسلم (2710)",
+      "hisn": 111,
+      "sahihayn": "both",
+      "dorar": "اللهم أسلمت نفسي إليك وفوضت أمري إليك",
+      "rulings": []
+    },
+    "wake_ahyana": {
+      "source": "رواه البخاري (6312)",
+      "hisn": 1,
+      "sahihayn": "bukhari",
+      "dorar": "الحمد لله الذي أحيانا بعد ما أماتنا وإليه النشور",
+      "rulings": []
+    },
+    "wake_taarra": {
+      "source": "رواه البخاري (1154)، واللفظ لابن ماجه (3878)",
+      "hisn": 2,
+      "sahihayn": "bukhari",
+      "dorar": "من تعار من الليل",
+      "rulings": []
+    },
+    "wake_afani": {
+      "source": "أخرجه الترمذي (3401)",
+      "hisn": 3,
+      "dorar": "عافاني في جسدي ورد علي روحي وأذن لي بذكره",
+      "rulings": [
+        { "by": "albani", "text": "حسن", "book": "صحيح الترمذي", "ref": "3401", "via": "dorar" },
+        { "by": "albani", "text": "حسن", "book": "صحيح الجامع", "ref": "329", "via": "dorar" },
+        { "by": "albani", "text": "جيد", "book": "الكلم الطيب", "ref": "45", "via": "dorar" }
+      ]
+    },
+    "wake_al_imran": {
+      "source": "رواه البخاري (4569)، ومسلم (763)",
+      "hisn": 4,
+      "sahihayn": "both",
+      "dorar": "إن في خلق السماوات والأرض واختلاف الليل والنهار",
+      "rulings": []
+    },
+    "travel_rukub": {
+      "source": "أخرجه أبو داود (2602)، والترمذي (3446)",
+      "hisn": 206,
+      "dorar": "يعجب من عبده إذا قال اغفر لي ذنوبي",
+      "rulings": [
+        { "by": "albani", "text": "صحيح", "book": "صحيح أبي داود", "ref": "2602", "via": "dorar" },
+        { "by": "albani", "text": "صحيح", "book": "صحيح الترمذي", "ref": "3446", "via": "dorar" },
+        { "by": "albani", "text": "حسن صحيح", "book": "الكلم الطيب", "ref": "173", "via": "dorar" }
+      ]
+    },
+    "travel_safar": {
+      "source": "رواه مسلم (1342)",
+      "hisn": 207,
+      "sahihayn": "muslim",
+      "dorar": "اللهم هون علينا سفرنا هذا واطو عنا بعده",
+      "rulings": []
+    },
+    "travel_qarya": {
+      "source": "أخرجه الحاكم (2/100)، وابن السني (524)",
+      "hisn": 208,
+      "dorar": "رب السماوات السبع وما أظللن ورب الأرضين السبع وما أقللن",
+      "rulings": [
+        { "by": "albani", "text": "إسناده صحيح وله شاهد", "book": "الكلم الطيب", "ref": "179", "via": "dorar" },
+        { "by": "albani", "text": "حسن لغيره", "book": "السلسلة الصحيحة", "ref": "2759", "via": "dorar" },
+        { "by": "albani", "text": "صحيح", "book": "تمام المنة", "ref": "323", "via": "dorar" }
+      ]
+    },
+    "travel_musafir_lil_muqim": {
+      "source": "أخرجه أحمد، وابن ماجه (2825)",
+      "hisn": 211,
+      "dorar": "أستودعكم الله الذي لا تضيع ودائعه",
+      "rulings": [
+        { "by": "albani", "text": "إسناده حسن", "book": "الكلم الطيب", "ref": "168", "via": "dorar" },
+        { "by": "albani", "text": "إسناده حسن", "book": "السلسلة الصحيحة", "ref": "6/103", "via": "dorar" },
+        { "by": "albani", "text": "صحيح", "book": "صحيح ابن ماجه", "ref": "2295", "via": "dorar", "note": "بلفظ: «أستودعُك اللهَ الذي لا تضيعُ ودائعُه»" }
+      ]
+    },
+    "travel_muqim_lil_musafir": {
+      "source": "أخرجه الترمذي (3443)، وأبو داود (2600)",
+      "hisn": 212,
+      "dorar": "أستودع الله دينك وأمانتك وخواتيم عملك",
+      "rulings": [
+        { "by": "albani", "text": "صحيح", "book": "صحيح الترمذي", "ref": "3443", "via": "dorar" },
+        { "by": "albani", "text": "صحيح", "book": "صحيح أبي داود", "ref": "2600", "via": "dorar" },
+        { "by": "albani", "text": "صحيح", "book": "صحيح الجامع", "ref": "957", "via": "dorar" }
+      ]
+    },
+    "travel_zawwad": {
+      "source": "أخرجه الترمذي (3444)",
+      "hisn": 213,
+      "dorar": "زودك الله التقوى وغفر ذنبك ويسر لك الخير حيثما كنت",
+      "rulings": [
+        { "by": "albani", "text": "حسن صحيح", "book": "صحيح الترمذي", "ref": "3444", "via": "dorar" },
+        { "by": "albani", "text": "حسن", "book": "صحيح الجامع", "ref": "3579", "via": "dorar" }
+      ]
+    },
+    "travel_takbir": {
+      "source": "رواه البخاري (2993)",
+      "hisn": 214,
+      "sahihayn": "bukhari",
+      "dorar": "كنا إذا صعدنا كبرنا وإذا نزلنا سبحنا",
+      "rulings": []
+    },
+    "travel_ashar": {
+      "source": "رواه مسلم (2718)",
+      "hisn": 215,
+      "sahihayn": "muslim",
+      "dorar": "سمع سامع بحمد الله وحسن بلائه علينا",
+      "rulings": []
+    },
+    "travel_manzil": {
+      "source": "رواه مسلم (2708)",
+      "hisn": 216,
+      "sahihayn": "muslim",
+      "dorar": "من نزل منزلا ثم قال أعوذ بكلمات الله التامات",
+      "rulings": []
+    },
+    "travel_return": {
+      "source": "رواه البخاري (1797)، ومسلم (1344)",
+      "hisn": 217,
+      "sahihayn": "both",
+      "dorar": "آيبون تائبون عابدون لربنا حامدون صدق الله وعده",
+      "rulings": []
+    },
+    "distress_abduk": {
+      "source": "أخرجه أحمد (3712)",
+      "hisn": 120,
+      "dorar": "اللهم إني عبدك ابن عبدك ابن أمتك ناصيتي بيدك",
+      "rulings": [
+        { "by": "albani", "text": "صحيح", "book": "السلسلة الصحيحة", "ref": "199", "via": "dorar" },
+        { "by": "albani", "text": "صحيح", "book": "الكلم الطيب", "ref": "124", "via": "dorar" },
+        { "by": "albani", "text": "صحيح", "book": "صحيح الترغيب", "ref": "1822", "via": "dorar" }
+      ]
+    },
+    "distress_hamm": {
+      "source": "رواه البخاري (6369)",
+      "hisn": 121,
+      "sahihayn": "bukhari",
+      "dorar": "اللهم إني أعوذ بك من الهم والحزن والعجز والكسل",
+      "rulings": []
+    },
+    "distress_karb": {
+      "source": "رواه البخاري (6346)، ومسلم (2730)",
+      "hisn": 122,
+      "sahihayn": "both",
+      "dorar": "لا إله إلا الله العظيم الحليم",
+      "rulings": []
+    },
+    "distress_rahmatak": {
+      "source": "أخرجه أبو داود (5090)، وأحمد",
+      "hisn": 123,
+      "dorar": "اللهم رحمتك أرجو فلا تكلني إلى نفسي طرفة عين",
+      "rulings": [
+        { "by": "albani", "text": "حسن", "book": "صحيح الجامع", "ref": "3388", "via": "dorar" },
+        { "by": "albani", "text": "حسن", "book": "صحيح الأدب المفرد", "ref": "539", "via": "dorar" },
+        { "by": "albani", "text": "حسن", "book": "صحيح الترغيب", "ref": "1823", "via": "dorar" }
+      ]
+    },
+    "distress_dhunnun": {
+      "source": "أخرجه الترمذي (3505)",
+      "hisn": 124,
+      "dorar": "دعوة ذي النون إذ دعا وهو في بطن الحوت",
+      "rulings": [
+        { "by": "albani", "text": "صحيح", "book": "صحيح الترمذي", "ref": "3505", "via": "dorar" },
+        { "by": "albani", "text": "صحيح", "book": "صحيح الجامع", "ref": "3383", "via": "dorar" }
+      ]
+    },
+    "distress_allah_rabbi": {
+      "source": "أخرجه أبو داود (1525)، وابن ماجه (3882)",
+      "hisn": 125,
+      "dorar": "الله الله ربي لا أشرك به شيئا",
+      "rulings": [
+        { "by": "albani", "text": "صحيح", "book": "صحيح أبي داود", "ref": "1525", "via": "dorar" },
+        { "by": "albani", "text": "صحيح", "book": "صحيح ابن ماجه", "ref": "3146", "via": "dorar" },
+        { "by": "albani", "text": "صحيح", "book": "السلسلة الصحيحة", "ref": "2755", "via": "dorar" },
+        { "by": "albani", "text": "إسناده حسن", "book": "الكلم الطيب", "ref": "122", "via": "dorar", "retracted": true, "note": "ثم تراجع الشيخ وصحّحه، انظر الصحيحة (2755)" },
+        { "by": "albani", "text": "منكر بزيادة (السبع)", "book": "السلسلة الضعيفة", "ref": "5604", "via": "dorar", "partial": true, "note": "رواية: «فليقل سبع مرات»" }
+      ]
+    },
+    "distress_ya_hayy_karb": {
+      "source": "أخرجه الترمذي (3524)",
+      "dorar": "كان إذا كربه أمر قال يا حي يا قيوم برحمتك أستغيث",
+      "rulings": [
+        { "by": "albani", "text": "حسن", "book": "صحيح الترمذي", "ref": "3524", "via": "dorar" },
+        { "by": "albani", "text": "صحيح", "book": "صحيح الجامع", "ref": "4777", "via": "dorar" },
+        { "by": "albani", "text": "حسن", "book": "الكلم الطيب", "ref": "119", "via": "dorar" }
+      ]
+    },
+    "prayer_istighfar_salam": {
+      "source": "رواه مسلم (591)",
+      "hisn": 66,
+      "sahihayn": "muslim",
+      "dorar": "اللهم أنت السلام ومنك السلام تباركت",
+      "rulings": []
+    },
+    "prayer_la_mania": {
+      "source": "رواه البخاري (844)، ومسلم (593)",
+      "hisn": 67,
+      "sahihayn": "both",
+      "dorar": "لا مانع لما أعطيت ولا معطي لما منعت",
+      "rulings": []
+    },
+    "prayer_la_hawla": {
+      "source": "رواه مسلم (594)",
+      "hisn": 68,
+      "sahihayn": "muslim",
+      "dorar": "لا إله إلا الله ولا نعبد إلا إياه له النعمة وله الفضل",
+      "rulings": []
+    },
+    "prayer_tasbih": {
+      "source": "رواه مسلم (597)",
+      "hisn": 69,
+      "sahihayn": "muslim",
+      "dorar": "من سبح الله في دبر كل صلاة ثلاثا وثلاثين",
+      "rulings": []
+    },
+    "prayer_muawwidhat": {
+      "source": "أخرجه أبو داود (1523)، والترمذي (2903)، والنسائي",
+      "hisn": 70,
+      "dorar": "أقرأ بالمعوذات في دبر كل صلاة",
+      "rulings": [
+        { "by": "albani", "text": "صحيح", "book": "صحيح أبي داود", "ref": "1523", "via": "dorar" },
+        { "by": "albani", "text": "صحيح", "book": "صحيح الترمذي", "ref": "2903", "via": "dorar" },
+        { "by": "albani", "text": "صحيح", "book": "صحيح النسائي", "ref": "1335", "via": "dorar" }
+      ]
+    },
+    "prayer_kursi": {
+      "source": "أخرجه النسائي في «عمل اليوم والليلة» (100)، وابن السني (121)",
+      "hisn": 71,
+      "dorar": "آية الكرسي دبر كل صلاة مكتوبة لم يمنعه من دخول الجنة",
+      "rulings": [
+        { "by": "albani", "text": "صحيح", "book": "صحيح الجامع", "ref": "6464", "via": "dorar" },
+        { "by": "albani", "text": "صحيح بمجموع طرقه", "book": "السلسلة الصحيحة", "ref": "972", "via": "dorar" },
+        { "by": "albani", "text": "صحيح", "book": "صحيح الترغيب", "ref": "1595", "via": "dorar" }
+      ]
+    },
+    "prayer_tahlil_10": {
+      "source": "أخرجه الترمذي (3474)، وأحمد",
+      "hisn": 72,
+      "dorar": "في دبر صلاة الفجر وهو ثان رجليه قبل أن يتكلم",
+      "rulings": [
+        { "by": "albani", "text": "حسن لغيره", "book": "صحيح الترغيب", "ref": "472", "via": "dorar" },
+        { "by": "albani", "text": "حسن لغيره", "book": "صحيح الترغيب", "ref": "473", "via": "dorar" },
+        { "by": "albani", "text": "حسن", "book": "صحيح الترمذي", "ref": "3534", "via": "dorar", "note": "رواية المغرب" }
+      ]
+    },
+    "prayer_aini": {
+      "source": "أخرجه أبو داود (1522)، والنسائي (1303)",
+      "dorar": "أعني على ذكرك وشكرك وحسن عبادتك",
+      "rulings": [
+        { "by": "albani", "text": "صحيح", "book": "صحيح أبي داود", "ref": "1522", "via": "dorar" },
+        { "by": "albani", "text": "صحيح", "book": "صحيح النسائي", "ref": "1302", "via": "dorar" },
+        { "by": "albani", "text": "صحيح", "book": "صحيح الجامع", "ref": "7969", "via": "dorar" }
+      ]
+    },
+    "prayer_ajirni": {
+      "source": "أخرجه أبو داود (5079)",
+      "dorar": "اللهم أجرني من النار سبع مرات",
+      "rulings": [
+        { "by": "albani", "text": "ضعيف", "book": "ضعيف أبي داود", "ref": "5079", "via": "dorar" },
+        { "by": "albani", "text": "ضعيف", "book": "السلسلة الضعيفة", "ref": "1624", "via": "dorar" },
+        { "by": "albani", "text": "ضعيف", "book": "ضعيف الجامع", "ref": "571", "via": "dorar" }
+      ]
+    }
+  }
+}
